@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automotive &amp; EV Termbase — Diffusion Works</title>
+<meta name="description" content="A verified six-language termbase for automotive and EV engineering (engine, driveline, chassis, body, electrical, EV powertrain and charging, ADAS, crash safety, NVH, manufacturing, quality and service): English, Japanese, Chinese, Korean, German and Spanish, with the translations not to use where errors really occur, sources and evidence for every term.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Noto+Sans+JP:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F4F6; --ink:#16202A; --slate:#5B6874; --rule:#D3D9DF;
+  --wafer:#2F45C8; --ng:#A8242E; --yellow:#FFD75E; --white:#FFFFFF;
+  --latin:"Archivo",system-ui,sans-serif;
+  --cjk:"Noto Sans JP","Noto Sans SC","Noto Sans KR",var(--latin);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--latin);font-variation-settings:"wdth" 100}
+a{color:var(--wafer);text-underline-offset:.18em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--wafer);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;align-items:baseline;padding:28px 0 0}
+.mark{font-weight:700;font-variation-settings:"wdth" 112;letter-spacing:-.01em;font-size:1.05rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+.top nav{text-align:right;margin-left:24px}
+.top nav a{display:inline-block;margin-left:12px;color:var(--slate);text-decoration:none;font-size:.86rem;white-space:nowrap}
+.top nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start;padding:72px 0 88px}
+h1{font-weight:800;font-variation-settings:"wdth" 70;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.98;letter-spacing:-.02em;margin:0 0 28px}
+.lede{font-size:1.2rem;line-height:1.55;max-width:34ch;margin:0 0 28px;color:var(--ink)}
+.status{color:var(--slate);font-size:.95rem;max-width:42ch;margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}
+.btn{display:inline-block;padding:13px 20px;font-weight:600;text-decoration:none;border-radius:2px;border:2px solid var(--ink);color:var(--ink);background:transparent;font-size:1rem}
+.btn.primary{background:var(--ink);color:var(--white)}
+.btn:hover{background:var(--wafer);border-color:var(--wafer);color:var(--white)}
+
+/* specimen */
+.specimen{background:var(--white);border:1px solid var(--rule);border-radius:2px}
+.picker{display:flex;flex-wrap:wrap;gap:6px;padding:14px 16px;border-bottom:1px solid var(--rule)}
+.picker button{font:500 .9rem var(--latin);border:1px solid var(--rule);background:var(--paper);color:var(--ink);padding:6px 10px;border-radius:2px;cursor:pointer}
+.picker button[aria-pressed="true"]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.headword{padding:22px 20px 6px;background:linear-gradient(var(--yellow),var(--yellow)) left bottom/100% 14px no-repeat}
+.headword h2{margin:0;font-weight:700;font-variation-settings:"wdth" 88;font-size:1.9rem;line-height:1.1}
+.def{padding:14px 20px 4px;margin:0;color:var(--slate);font-size:.98rem;max-width:62ch}
+table{width:100%;border-collapse:collapse;margin:8px 0 0}
+th,td{text-align:left;padding:11px 20px;border-top:1px solid var(--rule);vertical-align:baseline}
+th{font-weight:600;color:var(--slate);font-size:.9rem;width:5.5em}
+td.use{overflow-wrap:break-word;font-family:var(--cjk);font-size:1.12rem;font-weight:600}
+td.avoid{overflow-wrap:anywhere;font-family:var(--cjk);color:var(--ng);font-size:.98rem}
+td.avoid s{text-decoration-thickness:2px}
+thead th{border-top:0;padding-top:4px;padding-bottom:6px;font-size:.82rem}
+.src{padding:12px 20px 16px;margin:0;border-top:1px solid var(--rule);font-size:.88rem;color:var(--slate)}
+
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--rule)}
+h3{font-weight:700;font-variation-settings:"wdth" 80;font-size:clamp(1.7rem,3.2vw,2.4rem);line-height:1.08;letter-spacing:-.01em;margin:0 0 20px;max-width:22ch}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.cols h4{margin:0 0 8px;font-size:1.08rem;font-weight:700}
+.cols p{margin:0;color:var(--slate);max-width:36ch}
+.intro{max-width:62ch;margin:0 0 40px}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:0;max-width:820px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:3.2rem 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--rule)}
+ol.steps li::before{content:counter(s);font-weight:800;font-variation-settings:"wdth" 70;font-size:2rem;line-height:1;color:var(--wafer)}
+ol.steps b{display:block;margin-bottom:4px}
+ol.steps span{color:var(--slate)}
+
+.pricing{width:100%;max-width:880px;border-collapse:collapse}
+.pricing th,.pricing td{padding:18px 16px 18px 0;border-top:1px solid var(--rule);vertical-align:top}
+.pricing th{width:auto;font-size:1.05rem;color:var(--ink);font-weight:700}
+.pricing .price{font-weight:800;font-variation-settings:"wdth" 80;font-size:1.5rem;white-space:nowrap}
+.pricing td:last-child{color:var(--slate)}
+.note{color:var(--slate);font-size:.95rem;max-width:66ch;margin:24px 0 0}
+
+.coverage{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;max-width:880px}
+.coverage li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-top:1px solid var(--rule)}
+.coverage li span small{display:block;font-family:var(--cjk);color:var(--slate);font-size:.85rem}
+.coverage li b{font-variant-numeric:tabular-nums;font-weight:700}
+.cov-h{margin:56px 0 12px;font-size:1.08rem;font-weight:700}
+.formats{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0;padding:0;list-style:none}
+.formats li{border:1px solid var(--rule);background:var(--white);padding:8px 12px;font-size:.95rem}
+
+footer{padding:40px 0 56px;border-top:1px solid var(--rule);color:var(--slate);font-size:.9rem}
+footer p{margin:0 0 6px;max-width:70ch}
+
+@media (max-width:880px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:40px;padding:48px 0 64px}
+  .cols{grid-template-columns:1fr;gap:28px}
+  .coverage{grid-template-columns:minmax(0,1fr)}
+  .top nav a{margin-left:14px}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .top nav{display:none}
+  th,td{padding:10px 8px}
+  th:first-child{padding-left:14px}
+  td:last-child{padding-right:14px}
+  td.use,td.avoid{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}
+  td.use{font-size:1.02rem}
+  .headword,.def,.src{padding-left:14px;padding-right:14px}
+  .pricing th,.pricing td{display:block;padding:4px 0}
+  .pricing tr{display:block;border-top:1px solid var(--rule);padding:14px 0}
+  .pricing th,.pricing td{border:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="../">Diffusion Works</a>
+    <nav aria-label="Sections"><a href="#what">What's inside</a><a href="#verify">How terms are verified</a><a href="#pricing">Pricing</a><a href="#sample">Sample</a><a href="terms/">Terms</a><a href="../">Semiconductor termbase</a><a href="../machine-tools-robots/">Machine tools &amp; robots</a><a href="../lithium-ion-battery/">Battery manufacturing</a><a href="../plastics-molding/">Plastics molding</a><a href="../welding-joining/">Welding &amp; joining</a><a href="../renewable-energy/">Renewable energy</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Automotive and EV terms, in six languages, with the ones not to use.</h1>
+        <p class="lede">A verified termbase for translators and technical writers working on cars and EVs: owner&#39;s and repair manuals, service bulletins and diagnostic procedures, engineering specifications, test and homologation reports, functional safety work products, ADAS and automated driving documentation, EV battery and charging specifications, and supplier quality documents.</p>
+        <div class="actions">
+          <a class="btn primary" href="../sample/automotive-ev-sample-50.csv" download>Download the 50-term sample</a>
+          <a class="btn" href="https://diffusionworks.gumroad.com/l/automotive-ev-termbase?offer_code=AUTOFOUNDING20">Buy Pro — $199 launch price</a>
+        </div>
+        <p class="status">Version 1.0: 2,782 terms across engine, fuel, intake, exhaust and emissions, transmission and driveline, chassis, suspension and steering, brakes, wheels and tires, vehicle body, interior, exterior and HVAC, electrical systems and electronics, EV and hybrid powertrain, EV battery and charging, ADAS and automated driving, crash safety, vehicle dynamics and NVH, manufacturing and assembly, quality, testing and approval, and service and diagnostics. English (US forms, with UK forms as variants), Japanese, Chinese (simplified), Korean, German and Spanish. Japanese title: <span lang="ja">自動車・EV 多言語用語集</span>.</p>
+      </div>
+
+      <figure class="specimen" aria-label="Example entry from the termbase" style="margin:0">
+        <div class="picker" role="group" aria-label="Choose an example term" id="picker"></div>
+        <div class="headword"><h2 id="hw"></h2></div>
+        <p class="def" id="def"></p>
+        <table>
+          <thead><tr><th scope="col">Language</th><th scope="col">Use</th><th scope="col">Avoid</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="src">Source: <span id="src"></span></p>
+      </figure>
+    </div>
+
+    <section id="what">
+      <h3>What each entry gives you</h3>
+      <div class="cols">
+        <div><h4>The term engineers actually use</h4><p>One preferred rendering per language, plus accepted variants and the abbreviation where the industry uses one.</p></div>
+        <div><h4>The renderings to avoid</h4><p>Dictionary calques, false friends and terms for a neighbouring concept, each with a short reason, for 321 terms where the error really occurs. Renderings that turn a muffler into a scarf, a piston stroke into a medical stroke, a vehicle inlet into a vehicle connector, or fuel consumption into fuel economy, are flagged. They carry the TBX deprecated status, which translation tools that read it can show as forbidden terms and flag in your text.</p></div>
+        <div><h4>A source and evidence</h4><p>An English definition written for this termbase, the standard or reference it rests on, and the public documents that show the Japanese translation in use.</p></div>
+      </div>
+      <h4 class="cov-h">Coverage</h4>
+      <ul class="coverage" aria-label="Terms per category">
+        <li><span>Engine<small lang="ja">エンジン</small></span><b>278</b></li>
+        <li><span>Fuel, intake, exhaust and emissions<small lang="ja">燃料・吸排気・排出ガス</small></span><b>221</b></li>
+        <li><span>ADAS and automated driving<small lang="ja">運転支援・自動運転</small></span><b>219</b></li>
+        <li><span>Vehicle dynamics and NVH<small lang="ja">車両運動・NVH</small></span><b>217</b></li>
+        <li><span>EV and hybrid powertrain<small lang="ja">EV・ハイブリッドのパワートレイン</small></span><b>210</b></li>
+        <li><span>Vehicle body and vehicle types<small lang="ja">車体・車両の種類</small></span><b>190</b></li>
+        <li><span>Brakes, wheels and tires<small lang="ja">ブレーキ・ホイール・タイヤ</small></span><b>182</b></li>
+        <li><span>Chassis, suspension and steering<small lang="ja">シャシ・サスペンション・ステアリング</small></span><b>180</b></li>
+        <li><span>Transmission and driveline<small lang="ja">変速機・駆動系</small></span><b>178</b></li>
+        <li><span>Crash safety and occupant protection<small lang="ja">衝突安全・乗員保護</small></span><b>175</b></li>
+        <li><span>Electrical systems and electronics<small lang="ja">電装・電子</small></span><b>157</b></li>
+        <li><span>EV battery and charging<small lang="ja">EV 電池・充電</small></span><b>141</b></li>
+        <li><span>Interior, exterior and HVAC<small lang="ja">内外装・空調</small></span><b>120</b></li>
+        <li><span>Quality, testing and approval<small lang="ja">品質・試験・認証</small></span><b>117</b></li>
+        <li><span>Manufacturing and assembly<small lang="ja">製造・組立</small></span><b>108</b></li>
+        <li><span>Service, repair and diagnostics<small lang="ja">整備・修理・診断</small></span><b>89</b></li>
+      </ul>
+    </section>
+
+    <section id="verify">
+      <h3>How terms are verified</h3>
+      <p class="intro">No term is included because it sounds right. Each one passes the same checks, and terms that fail any of them are held back for a later update rather than guessed.</p>
+      <ol class="steps">
+        <li><div><b>Sourced headword</b><span>Every English headword is tied to an ISO, IEC, SAE, JIS or JASO standard or a UN Regulation (such as ISO 8855, ISO 26262, ISO 21448, SAE J3016, ISO 6469 and IEC 61851), technical literature or a public catalogue.</span></div></li>
+        <li><div><b>Blind back-translation</b><span>Each translation is translated back to English by a separate pass that has not seen the original, and must return the same concept.</span></div></li>
+        <li><div><b>Definition match</b><span>Each translation is checked against the definition, so a term for a whole system or assembly is not given for a single part, a device is not given the name of its function, and a quantity is not given the word for its inverse (fuel consumption and fuel economy).</span></div></li>
+        <li><div><b>Public evidence</b><span>The Japanese translation must appear in a national or international standard, in the published documents of at least two unrelated manufacturers, in a publication of a public body or industry association such as MLIT, JSAE or JAPIA, or in at least three papers across two or more journals on J-STAGE. Where a cited standard has a Chinese, Korean, German or Spanish national edition whose title we could check, the translation was compared with it as well. Renderings to avoid were reviewed a second time, and any that manufacturers, standards or public bodies actually use for the same concept were removed.</span></div></li>
+      </ol>
+    </section>
+
+    <section id="pricing">
+      <h3>Pricing</h3>
+      <table class="pricing">
+        <tbody>
+          <tr><th scope="row">Sample</th><td class="price">Free</td><td>50 terms in CSV and TBX, for evaluation. Not for commercial use.</td></tr>
+          <tr><th scope="row">Pro</th><td class="price">$299</td><td>The full termbase for one person, with one year of updates. CSV, TBX and JSON. Launch price of $199 for the first 20 buyers.<br><a class="btn primary" style="margin-top:12px" href="https://diffusionworks.gumroad.com/l/automotive-ev-termbase?offer_code=AUTOFOUNDING20">Buy Pro — $199 launch price</a></td></tr>
+          <tr><th scope="row">Team</th><td class="price">From $1,000 / year</td><td>For translation companies and documentation teams sharing the termbase inside one organisation: up to 10 named users, with updates released during the subscription (about quarterly). <a href="mailto:diffusionworks014@gmail.com?subject=Team%20licence%20%E2%80%94%20Automotive%20%26%20EV%20Termbase">Ask for a quote</a>.</td></tr>
+          <tr><th scope="row">API</th><td class="price">Planned</td><td>Term lookup and batch checking for translation and LLM workflows, priced monthly. Details after launch.</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Purchases are handled by Gumroad as merchant of record, which collects any applicable sales tax or VAT. The full licence can be read before you buy: <a href="../licence/auto/LICENSE.txt">LICENSE.txt</a> (<a href="../licence/auto/LICENSE_ja.txt">日本語訳</a>). The termbase is a reference for professionals; it does not translate documents and is not a substitute for review of safety-critical text.</p>
+    </section>
+
+    <section id="sample">
+      <h3>Try it in your own tools</h3>
+      <p class="intro">The sample has the same structure as the full termbase. Import the TBX into your CAT tool (Trados, memoQ, Phrase and others read TBX; some versions need conversion or attribute mapping) to see preferred and deprecated terms, or open the CSV in a spreadsheet.</p>
+      <ul class="formats">
+        <li><a href="../sample/automotive-ev-sample-50.csv" download>Sample, CSV</a></li>
+        <li><a href="../sample/automotive-ev-sample-50.tbx" download>Sample, TBX (ISO 30042)</a></li>
+        <li><a href="../sample/LICENSE-sample-auto.txt">Sample licence</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Diffusion Works, Japan. Terminology references for the semiconductor equipment, machine tool, battery manufacturing, plastics processing, welding, renewable energy and automotive industries.</p>
+    <p>Contact: <a href="mailto:diffusionworks014@gmail.com">diffusionworks014@gmail.com</a>. Corrections to any term are welcome and are included in the next update.</p>
+    <p>Definitions are original. Standards are cited by number and title only; no standard text is reproduced.</p>
+    <p><a href="terms/">Browse 221 terms online</a> · <a href="../">Semiconductor Equipment Termbase</a> · <a href="../machine-tools-robots/">Machine Tools &amp; Industrial Robots Termbase</a> · <a href="../lithium-ion-battery/">Lithium-ion Battery Manufacturing Termbase</a> · <a href="../plastics-molding/">Injection Molding &amp; Plastics Processing Termbase</a> · <a href="../welding-joining/">Welding &amp; Joining Termbase</a> · <a href="../renewable-energy/">Renewable Energy Termbase</a> · <a href="../licence/auto/LICENSE.txt">Licence</a> · <a href="../licence/auto/LICENSE_ja.txt">使用許諾（日本語訳）</a> · <a href="../licensor.html">Licensor information</a></p>
+  </footer>
+</div>
+
+<script>
+const T=[
+ {
+  "en": "muffler",
+  "def": "Exhaust system component with chambers, perforated tubes and/or absorptive packing that reduces exhaust noise by reflection and absorption before the gas leaves the tailpipe.",
+  "t": {
+   "ja": "マフラー",
+   "zh": "消声器",
+   "ko": "머플러",
+   "de": "Schalldämpfer",
+   "es": "silenciador"
+  },
+  "n": {
+   "ja": "襟巻き",
+   "zh": "围巾",
+   "ko": "목도리",
+   "de": "Schal",
+   "es": "bufanda"
+  },
+  "s": "Bosch Automotive Handbook (Robert Bosch GmbH / Wiley)"
+ },
+ {
+  "en": "vehicle inlet",
+  "def": "Socket on the vehicle, part of the charging coupler, into which the vehicle connector at the end of the charging cable is inserted for conductive charging.",
+  "t": {
+   "ja": "車両インレット",
+   "zh": "车辆插座",
+   "ko": "자동차 인렛",
+   "de": "Fahrzeugstecker",
+   "es": "entrada de vehículo"
+  },
+  "n": {
+   "ja": "車両コネクタ",
+   "zh": "车辆插头",
+   "ko": "자동차 커넥터",
+   "de": "Fahrzeugkupplung",
+   "es": "conector de vehículo"
+  },
+  "s": "IEC 62196-1 Plugs, socket-outlets, vehicle connectors and vehicle inlets — Conductive charging of electric vehicles — Part 1: General requirements"
+ },
+ {
+  "en": "stroke",
+  "def": "Distance traveled by the piston between top dead center and bottom dead center in an engine cylinder.",
+  "t": {
+   "ja": "ストローク",
+   "zh": "行程",
+   "ko": "행정",
+   "de": "Hub",
+   "es": "carrera"
+  },
+  "n": {
+   "ja": "脳卒中",
+   "zh": "中风",
+   "ko": "뇌졸중",
+   "de": "Schlaganfall",
+   "es": "accidente cerebrovascular"
+  },
+  "s": "ISO 2710-1 Reciprocating internal combustion engines — Vocabulary — Part 1: Terms for engine design and operation"
+ },
+ {
+  "en": "fuel cell stack",
+  "def": "Assembly of many single fuel cells, membrane electrode assemblies with bipolar plates, stacked in series between end plates with manifolds, that converts hydrogen and air into electricity to power a fuel cell electric vehicle.",
+  "t": {
+   "ja": "燃料電池スタック",
+   "zh": "燃料电池堆",
+   "ko": "연료전지 스택",
+   "de": "Brennstoffzellenstapel",
+   "es": "stack de pilas de combustible"
+  },
+  "n": {
+   "ja": "煙突",
+   "zh": "烟囱",
+   "ko": "굴뚝",
+   "de": "Schornstein",
+   "es": "chimenea"
+  },
+  "s": "GB/T 24548 Fuel cell electric vehicles - Terminology"
+ },
+ {
+  "en": "sound pressure level",
+  "def": "Ten times the base-10 logarithm of the ratio of the squared sound pressure to the squared reference pressure of 20 µPa, expressed in decibels.",
+  "t": {
+   "ja": "音圧レベル",
+   "zh": "声压级",
+   "ko": "음압레벨",
+   "de": "Schalldruckpegel",
+   "es": "nivel de presión sonora"
+  },
+  "n": {
+   "ja": "音響パワーレベル",
+   "zh": "声功率级",
+   "ko": "음향 파워 레벨",
+   "de": "Schallleistungspegel",
+   "es": "nivel de potencia acústica"
+  },
+  "s": "IEC 61672-1 Electroacoustics — Sound level meters — Part 1: Specifications"
+ },
+ {
+  "en": "limited-slip differential",
+  "def": "Differential that limits the speed difference between its two outputs by friction, gearing or viscous coupling, so that drive torque is passed to the wheel with more grip.",
+  "t": {
+   "ja": "差動制限機構",
+   "zh": "防滑差速器",
+   "ko": "차동 제한 장치",
+   "de": "Selbstsperrdifferenzial",
+   "es": "diferencial autoblocante"
+  },
+  "n": {
+   "ja": "デフロック",
+   "zh": "差速锁",
+   "ko": "차동 잠금 장치",
+   "de": "Differenzialsperre",
+   "es": "bloqueo del diferencial"
+  },
+  "s": "Heisler, Advanced Vehicle Technology (2nd ed., Butterworth-Heinemann)"
+ }
+];
+const L=[["ja","Japanese"],["zh","Chinese"],["ko","Korean"],["de","German"],["es","Spanish"]];
+const pk=document.getElementById("picker");
+function show(i){
+  const x=T[i];
+  document.getElementById("hw").textContent=x.en;
+  document.getElementById("def").textContent=x.def;
+  document.getElementById("src").textContent=x.s;
+  const tb=document.getElementById("rows"); tb.innerHTML="";
+  L.forEach(([k,name])=>{
+    const tr=document.createElement("tr");
+    const th=document.createElement("th"); th.scope="row"; th.textContent=name;
+    const u=document.createElement("td"); u.className="use"; u.lang=k; u.textContent=x.t[k];
+    const a=document.createElement("td"); a.className="avoid"; a.lang=k;
+    if(x.n[k]){const s=document.createElement("s"); s.textContent=x.n[k]; a.appendChild(s);} else {a.textContent="—"; a.style.color="var(--rule)";}
+    tr.append(th,u,a); tb.appendChild(tr);
+  });
+  [...pk.children].forEach((b,j)=>b.setAttribute("aria-pressed",j===i?"true":"false"));
+}
+T.forEach((x,i)=>{const b=document.createElement("button");b.type="button";b.textContent=x.en;b.onclick=()=>show(i);pk.appendChild(b)});
+show(0);
+</script>
+</body>
+</html>
