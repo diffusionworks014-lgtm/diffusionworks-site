@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESG &amp; Sustainability Disclosure Termbase — Diffusion Works</title>
+<meta name="description" content="A verified six-language termbase for ESG and sustainability disclosure (GHG accounting, climate risk and transition plans, sustainability reporting and assurance, carbon markets, nature and biodiversity, social and human rights, governance and sustainable finance): English, Japanese, Chinese, Korean, German and Spanish, with sources and evidence for every term and the translations not to use where errors really occur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Noto+Sans+JP:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F4F6; --ink:#16202A; --slate:#5B6874; --rule:#D3D9DF;
+  --wafer:#2F45C8; --ng:#A8242E; --yellow:#FFD75E; --white:#FFFFFF;
+  --latin:"Archivo",system-ui,sans-serif;
+  --cjk:"Noto Sans JP","Noto Sans SC","Noto Sans KR",var(--latin);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--latin);font-variation-settings:"wdth" 100}
+a{color:var(--wafer);text-underline-offset:.18em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--wafer);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;align-items:baseline;padding:28px 0 0}
+.mark{font-weight:700;font-variation-settings:"wdth" 112;letter-spacing:-.01em;font-size:1.05rem;color:var(--ink);text-decoration:none;white-space:nowrap}
+.top nav{text-align:right;margin-left:24px}
+.top nav a{display:inline-block;margin-left:12px;color:var(--slate);text-decoration:none;font-size:.86rem;white-space:nowrap}
+.top nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start;padding:72px 0 88px}
+h1{font-weight:800;font-variation-settings:"wdth" 70;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.98;letter-spacing:-.02em;margin:0 0 28px}
+.lede{font-size:1.2rem;line-height:1.55;max-width:34ch;margin:0 0 28px;color:var(--ink)}
+.status{color:var(--slate);font-size:.95rem;max-width:42ch;margin:0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}
+.btn{display:inline-block;padding:13px 20px;font-weight:600;text-decoration:none;border-radius:2px;border:2px solid var(--ink);color:var(--ink);background:transparent;font-size:1rem}
+.btn.primary{background:var(--ink);color:var(--white)}
+.btn:hover{background:var(--wafer);border-color:var(--wafer);color:var(--white)}
+
+/* specimen */
+.specimen{background:var(--white);border:1px solid var(--rule);border-radius:2px}
+.picker{display:flex;flex-wrap:wrap;gap:6px;padding:14px 16px;border-bottom:1px solid var(--rule)}
+.picker button{font:500 .9rem var(--latin);border:1px solid var(--rule);background:var(--paper);color:var(--ink);padding:6px 10px;border-radius:2px;cursor:pointer}
+.picker button[aria-pressed="true"]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.headword{padding:22px 20px 6px;background:linear-gradient(var(--yellow),var(--yellow)) left bottom/100% 14px no-repeat}
+.headword h2{margin:0;font-weight:700;font-variation-settings:"wdth" 88;font-size:1.9rem;line-height:1.1}
+.def{padding:14px 20px 4px;margin:0;color:var(--slate);font-size:.98rem;max-width:62ch}
+table{width:100%;border-collapse:collapse;margin:8px 0 0}
+th,td{text-align:left;padding:11px 20px;border-top:1px solid var(--rule);vertical-align:baseline}
+th{font-weight:600;color:var(--slate);font-size:.9rem;width:5.5em}
+td.use{overflow-wrap:break-word;font-family:var(--cjk);font-size:1.12rem;font-weight:600}
+td.avoid{overflow-wrap:anywhere;font-family:var(--cjk);color:var(--ng);font-size:.98rem}
+td.avoid s{text-decoration-thickness:2px}
+thead th{border-top:0;padding-top:4px;padding-bottom:6px;font-size:.82rem}
+.src{padding:12px 20px 16px;margin:0;border-top:1px solid var(--rule);font-size:.88rem;color:var(--slate)}
+
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--rule)}
+h3{font-weight:700;font-variation-settings:"wdth" 80;font-size:clamp(1.7rem,3.2vw,2.4rem);line-height:1.08;letter-spacing:-.01em;margin:0 0 20px;max-width:22ch}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.cols h4{margin:0 0 8px;font-size:1.08rem;font-weight:700}
+.cols p{margin:0;color:var(--slate);max-width:36ch}
+.intro{max-width:62ch;margin:0 0 40px}
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:0;max-width:820px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:3.2rem 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--rule)}
+ol.steps li::before{content:counter(s);font-weight:800;font-variation-settings:"wdth" 70;font-size:2rem;line-height:1;color:var(--wafer)}
+ol.steps b{display:block;margin-bottom:4px}
+ol.steps span{color:var(--slate)}
+
+.pricing{width:100%;max-width:880px;border-collapse:collapse}
+.pricing th,.pricing td{padding:18px 16px 18px 0;border-top:1px solid var(--rule);vertical-align:top}
+.pricing th{width:auto;font-size:1.05rem;color:var(--ink);font-weight:700}
+.pricing .price{font-weight:800;font-variation-settings:"wdth" 80;font-size:1.5rem;white-space:nowrap}
+.pricing td:last-child{color:var(--slate)}
+.note{color:var(--slate);font-size:.95rem;max-width:66ch;margin:24px 0 0}
+
+.coverage{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;max-width:880px}
+.coverage li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-top:1px solid var(--rule)}
+.coverage li span small{display:block;font-family:var(--cjk);color:var(--slate);font-size:.85rem}
+.coverage li b{font-variant-numeric:tabular-nums;font-weight:700}
+.cov-h{margin:56px 0 12px;font-size:1.08rem;font-weight:700}
+.formats{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 0;padding:0;list-style:none}
+.formats li{border:1px solid var(--rule);background:var(--white);padding:8px 12px;font-size:.95rem}
+
+footer{padding:40px 0 56px;border-top:1px solid var(--rule);color:var(--slate);font-size:.9rem}
+footer p{margin:0 0 6px;max-width:70ch}
+
+@media (max-width:880px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:40px;padding:48px 0 64px}
+  .cols{grid-template-columns:1fr;gap:28px}
+  .coverage{grid-template-columns:minmax(0,1fr)}
+  .top nav a{margin-left:14px}
+}
+@media (max-width:520px){
+  .wrap{padding:0 16px}
+  .top nav{display:none}
+  th,td{padding:10px 8px}
+  th:first-child{padding-left:14px}
+  td:last-child{padding-right:14px}
+  td.use,td.avoid{overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}
+  td.use{font-size:1.02rem}
+  .headword,.def,.src{padding-left:14px;padding-right:14px}
+  .pricing th,.pricing td{display:block;padding:4px 0}
+  .pricing tr{display:block;border-top:1px solid var(--rule);padding:14px 0}
+  .pricing th,.pricing td{border:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="../">Diffusion Works</a>
+    <nav aria-label="Sections"><a href="#what">What's inside</a><a href="#verify">How terms are verified</a><a href="#pricing">Pricing</a><a href="#sample">Sample</a><a href="terms/">Terms</a><a href="../">Semiconductor termbase</a><a href="../machine-tools-robots/">Machine tools &amp; robots</a><a href="../lithium-ion-battery/">Battery manufacturing</a><a href="../plastics-molding/">Plastics molding</a><a href="../welding-joining/">Welding &amp; joining</a><a href="../renewable-energy/">Renewable energy</a><a href="../automotive-ev/">Automotive &amp; EV</a></nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>ESG and sustainability disclosure terms, in six languages, with the ones not to use.</h1>
+        <p class="lede">A verified termbase for translators, reviewers and writers working on sustainability disclosures: sustainability and integrated reports, climate-related disclosures under IFRS S2, the SSBJ standards and ESRS, GHG inventories and verification statements, assurance reports, transition plans, nature-related disclosures, human rights due diligence reports and green bond frameworks.</p>
+        <div class="actions">
+          <a class="btn primary" href="../sample/esg-sustainability-disclosure-sample-50.csv" download>Download the 50-term sample</a>
+          <a class="btn" href="https://diffusionworks.gumroad.com/l/esg-termbase?offer_code=ESGFOUNDING20">Buy Pro — $199 launch price</a>
+        </div>
+        <p class="status">Version 1.0: 1,698 terms across GHG accounting and carbon footprint, climate risk, scenarios and transition plans, sustainability reporting and assurance, carbon markets and energy attributes, nature, biodiversity, water, pollution and circularity, social, human rights and occupational health and safety, governance and business conduct, and sustainable finance. English (US forms, with UK forms as variants), Japanese, Chinese (simplified), Korean, German and Spanish. Japanese title: <span lang="ja">ESG・サステナビリティ開示 多言語用語集</span>.</p>
+      </div>
+
+      <figure class="specimen" aria-label="Example entry from the termbase" style="margin:0">
+        <div class="picker" role="group" aria-label="Choose an example term" id="picker"></div>
+        <div class="headword"><h2 id="hw"></h2></div>
+        <p class="def" id="def"></p>
+        <table>
+          <thead><tr><th scope="col">Language</th><th scope="col">Use</th><th scope="col">Avoid</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p class="src">Source: <span id="src"></span></p>
+      </figure>
+    </div>
+
+    <section id="what">
+      <h3>What each entry gives you</h3>
+      <div class="cols">
+        <div><h4>The term the standards use</h4><p>One preferred rendering per language, following the SSBJ standards, the official Japanese translations of IFRS and the GHG Protocol, and the official language versions of ESRS and EU legislation where the concept appears in them, plus accepted variants and abbreviations.</p></div>
+        <div><h4>The renderings to avoid</h4><p>False friends and terms for a neighbouring concept, each with a short reason, for 50 terms where the error really occurs. Renderings that turn the surrender of emission allowances into a military surrender, gross calorific value into net calorific value, systemic risk into systematic risk, or an adverse assurance conclusion into an everyday &ldquo;unfavourable conclusion&rdquo;, are flagged. Every one was checked a second time; renderings that standards, regulators or companies actually use for the same concept were removed. They carry the TBX deprecated status, which translation tools that read it can show as forbidden terms and flag in your text.</p></div>
+        <div><h4>A source and evidence</h4><p>An English definition written for this termbase, the standard, framework or legal act it rests on, and the public documents that show the Japanese translation in use.</p></div>
+      </div>
+      <h4 class="cov-h">Coverage</h4>
+      <ul class="coverage" aria-label="Terms per category">
+        <li><span>Nature, biodiversity, water, pollution and circularity<small lang="ja">自然・生物多様性・水・汚染・資源循環</small></span><b>313</b></li>
+        <li><span>GHG accounting and carbon footprint<small lang="ja">GHG 算定・カーボンフットプリント</small></span><b>275</b></li>
+        <li><span>Climate risk, scenarios and transition plans<small lang="ja">気候関連リスク・シナリオ・移行計画</small></span><b>263</b></li>
+        <li><span>Social, human rights and occupational health and safety<small lang="ja">社会・人権・労働安全衛生</small></span><b>231</b></li>
+        <li><span>Sustainability reporting and assurance<small lang="ja">サステナビリティ報告・保証</small></span><b>210</b></li>
+        <li><span>Carbon markets and energy attributes<small lang="ja">炭素市場・エネルギー属性</small></span><b>194</b></li>
+        <li><span>Sustainable finance<small lang="ja">サステナブルファイナンス</small></span><b>152</b></li>
+        <li><span>Governance and business conduct<small lang="ja">ガバナンス・事業行動</small></span><b>60</b></li>
+      </ul>
+    </section>
+
+    <section id="verify">
+      <h3>How terms are verified</h3>
+      <p class="intro">No term is included because it sounds right. Each one passes the same checks, and terms that fail any of them are held back for a later update rather than guessed.</p>
+      <ol class="steps">
+        <li><div><b>Sourced headword</b><span>Every English headword is tied to a public source cited by number and title: IFRS S1 and S2, the SSBJ standards, ESRS, GRI, the GHG Protocol, ISO 14064 and ISO 14067, ISSA 5000, TNFD, IPCC glossaries, ILO and OECD instruments, EU regulations, or guidance from standard setters and public bodies. ESRS is covered in both versions: every entry resting on ESRS Set 1 (Delegated Regulation (EU) 2023/2772) was checked against the revised ESRS (Delegated Regulation (EU) 2026/1563), and 303 entries cite the disclosure requirement or glossary entry of both. German and Spanish terms follow the official language versions of the revised ESRS, with the earlier wording kept as a variant.</span></div></li>
+        <li><div><b>Blind back-translation</b><span>Each translation is translated back to English by a separate pass that has not seen the original, and must return the same concept.</span></div></li>
+        <li><div><b>Definition match</b><span>Each translation is checked against the definition, so a broader term is not given for a narrower concept, a disclosed metric is not given the name of a calculation method, and a term specific to one scheme is not given for the general concept. Definitions do not depend on disclosure requirement numbers.</span></div></li>
+        <li><div><b>Public evidence</b><span>The Japanese translation must appear in the SSBJ standards, in the published reports of at least two unrelated companies, in a publication of a public body or standard setter such as the FSA, the Ministry of the Environment, METI or JICPA, or in at least three papers across two or more journals on J-STAGE in the same sense (strings that J-STAGE uses mainly in another field do not count). Renderings to avoid were reviewed a second time, and any that standards, regulators or companies actually use for the same concept were removed.</span></div></li>
+      </ol>
+    </section>
+
+    <section id="pricing">
+      <h3>Pricing</h3>
+      <table class="pricing">
+        <tbody>
+          <tr><th scope="row">Sample</th><td class="price">Free</td><td>50 terms in CSV and TBX, for evaluation. Not for commercial use.</td></tr>
+          <tr><th scope="row">Pro</th><td class="price">$299</td><td>The full termbase for one person, with one year of updates. CSV, TBX and JSON. Launch price of $199 for the first 20 buyers.<br><a class="btn primary" style="margin-top:12px" href="https://diffusionworks.gumroad.com/l/esg-termbase?offer_code=ESGFOUNDING20">Buy Pro — $199 launch price</a></td></tr>
+          <tr><th scope="row">Team</th><td class="price">From $1,000 / year</td><td>For translation companies and reporting teams sharing the termbase inside one organisation: up to 10 named users, with updates released during the subscription (about quarterly). <a href="mailto:diffusionworks014@gmail.com?subject=Team%20licence%20%E2%80%94%20ESG%20%26%20Sustainability%20Disclosure%20Termbase">Ask for a quote</a>.</td></tr>
+          <tr><th scope="row">API</th><td class="price">Planned</td><td>Term lookup and batch checking for translation and LLM workflows, priced monthly. Details after launch.</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Purchases are handled by Gumroad as merchant of record, which collects any applicable sales tax or VAT. The full licence can be read before you buy: <a href="../licence/esg/LICENSE.txt">LICENSE.txt</a> (<a href="../licence/esg/LICENSE_ja.txt">日本語訳</a>). The termbase is a reference for professionals; it does not translate documents and is not a substitute for review of statutory disclosures, assurance reports or other text with legal effect. It is not legal, accounting or investment advice.</p>
+    </section>
+
+    <section id="sample">
+      <h3>Try it in your own tools</h3>
+      <p class="intro">The sample has the same structure as the full termbase. Import the TBX into your CAT tool (Trados, memoQ, Phrase and others read TBX; some versions need conversion or attribute mapping) to see preferred and deprecated terms, or open the CSV in a spreadsheet.</p>
+      <ul class="formats">
+        <li><a href="../sample/esg-sustainability-disclosure-sample-50.csv" download>Sample, CSV</a></li>
+        <li><a href="../sample/esg-sustainability-disclosure-sample-50.tbx" download>Sample, TBX (ISO 30042)</a></li>
+        <li><a href="../sample/LICENSE-sample-esg.txt">Sample licence</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Diffusion Works, Japan. Terminology references for the semiconductor equipment, machine tool, battery manufacturing, plastics processing, welding, renewable energy and automotive industries, and for ESG and sustainability disclosure.</p>
+    <p>Contact: <a href="mailto:diffusionworks014@gmail.com">diffusionworks014@gmail.com</a>. Corrections to any term are welcome and are included in the next update.</p>
+    <p>Definitions are original. Standards are cited by number and title only; no standard text is reproduced.</p>
+    <p><a href="terms/">Browse 30 terms online</a> · <a href="../">Semiconductor Equipment Termbase</a> · <a href="../machine-tools-robots/">Machine Tools &amp; Industrial Robots Termbase</a> · <a href="../lithium-ion-battery/">Lithium-ion Battery Manufacturing Termbase</a> · <a href="../plastics-molding/">Injection Molding &amp; Plastics Processing Termbase</a> · <a href="../welding-joining/">Welding &amp; Joining Termbase</a> · <a href="../renewable-energy/">Renewable Energy Termbase</a> · <a href="../automotive-ev/">Automotive &amp; EV Termbase</a> · <a href="../licence/esg/LICENSE.txt">Licence</a> · <a href="../licence/esg/LICENSE_ja.txt">使用許諾（日本語訳）</a> · <a href="../licensor.html">Licensor information</a></p>
+  </footer>
+</div>
+
+<script>
+const T=[
+ {
+  "en": "surrender",
+  "def": "In an emissions trading system, the handing over by a regulated entity of allowances or other eligible units equal to its verified emissions for a compliance period, after which those units are canceled and cannot be used again.",
+  "t": {
+   "ja": "排出枠の償却",
+   "zh": "清缴",
+   "ko": "배출권 제출",
+   "de": "Abgabe von Zertifikaten",
+   "es": "entrega de derechos de emisión"
+  },
+  "n": {
+   "ja": "降伏",
+   "zh": "投降",
+   "ko": "항복",
+   "de": "Kapitulation",
+   "es": "rendición"
+  },
+  "s": "Directive 2003/87/EC (EU ETS), Art. 12(3), as amended by Directive (EU) 2023/959"
+ },
+ {
+  "en": "gross calorific value",
+  "def": "The amount of heat released by complete combustion of a unit of fuel when the water vapor formed is condensed, so that its latent heat is included. Japanese energy statistics and reporting schemes use this basis, whereas IPCC default factors use net calorific value.",
+  "t": {
+   "ja": "高位発熱量",
+   "zh": "高位发热量",
+   "ko": "고위발열량",
+   "de": "Brennwert",
+   "es": "poder calorífico superior"
+  },
+  "n": {
+   "ja": "低位発熱量",
+   "zh": "低位发热量",
+   "ko": "저위발열량",
+   "de": "unterer Heizwert",
+   "es": "poder calorífico inferior"
+  },
+  "s": "2006 IPCC Guidelines for National Greenhouse Gas Inventories, Volume 2: Energy, Chapter 1"
+ },
+ {
+  "en": "systemic risk",
+  "def": "The risk of breakdown of an entire system, such as an ecosystem, a financial system or an economy, arising from interactions and cascading failures among its parts rather than from the failure of a single part; ESRS Set 1 (2023) E4 gave ecosystem collapse, aggregated risk and contagion risk as examples of nature-related systemic risks.",
+  "t": {
+   "ja": "システミック・リスク",
+   "zh": "系统性风险",
+   "ko": "시스템 리스크",
+   "de": "systemisches Risiko",
+   "es": "riesgo sistémico"
+  },
+  "n": {
+   "ja": "システマティック・リスク",
+   "zh": "",
+   "ko": "체계적 위험",
+   "de": "systematisches Risiko",
+   "es": "riesgo sistemático"
+  },
+  "s": "ESRS (2026) Annex II glossary (Delegated Regulation (EU) 2026/1563)"
+ },
+ {
+  "en": "adverse conclusion",
+  "def": "In a sustainability assurance engagement, the conclusion expressed when the practitioner determines that misstatements in the sustainability information are both material and pervasive.",
+  "t": {
+   "ja": "否定的結論",
+   "zh": "否定结论",
+   "ko": "부정적 결론",
+   "de": "versagtes Prüfungsurteil",
+   "es": "conclusión desfavorable"
+  },
+  "n": {
+   "ja": "不利な結論",
+   "zh": "不利结论",
+   "ko": "불리한 결론",
+   "de": "nachteilige Schlussfolgerung",
+   "es": ""
+  },
+  "s": "ISSA 5000 General Requirements for Sustainability Assurance Engagements (IAASB, 2024)"
+ },
+ {
+  "en": "turnover KPI",
+  "def": "Under the EU Taxonomy Disclosures Delegated Act, the key performance indicator giving the proportion of a non-financial undertaking's net turnover derived from products or services associated with taxonomy-aligned economic activities.",
+  "t": {
+   "ja": "売上高KPI",
+   "zh": "营业额关键绩效指标",
+   "ko": "매출액 KPI",
+   "de": "Umsatz-KPI",
+   "es": "KPI de volumen de negocios"
+  },
+  "n": {
+   "ja": "離職率",
+   "zh": "离职率",
+   "ko": "이직률",
+   "de": "Fluktuation",
+   "es": "rotación"
+  },
+  "s": "Commission Delegated Regulation (EU) 2021/2178 (Disclosures Delegated Act), Annex I, 1.1.1"
+ },
+ {
+  "en": "primary data",
+  "def": "Data specific to a particular activity or process within the reporting company's operations or value chain, measured directly or calculated from direct measurements, such as supplier-provided activity data, in contrast to secondary data such as industry averages.",
+  "t": {
+   "ja": "一次データ",
+   "zh": "初级数据",
+   "ko": "1차 데이터",
+   "de": "Primärdaten",
+   "es": "datos primarios"
+  },
+  "n": {
+   "ja": "主要データ",
+   "zh": "主要数据",
+   "ko": "주요 데이터",
+   "de": "",
+   "es": "datos principales"
+  },
+  "s": "ISO 14067:2018 Greenhouse gases — Carbon footprint of products"
+ }
+];
+const L=[["ja","Japanese"],["zh","Chinese"],["ko","Korean"],["de","German"],["es","Spanish"]];
+const pk=document.getElementById("picker");
+function show(i){
+  const x=T[i];
+  document.getElementById("hw").textContent=x.en;
+  document.getElementById("def").textContent=x.def;
+  document.getElementById("src").textContent=x.s;
+  const tb=document.getElementById("rows"); tb.innerHTML="";
+  L.forEach(([k,name])=>{
+    const tr=document.createElement("tr");
+    const th=document.createElement("th"); th.scope="row"; th.textContent=name;
+    const u=document.createElement("td"); u.className="use"; u.lang=k; u.textContent=x.t[k];
+    const a=document.createElement("td"); a.className="avoid"; a.lang=k;
+    if(x.n[k]){const s=document.createElement("s"); s.textContent=x.n[k]; a.appendChild(s);} else {a.textContent="—"; a.style.color="var(--rule)";}
+    tr.append(th,u,a); tb.appendChild(tr);
+  });
+  [...pk.children].forEach((b,j)=>b.setAttribute("aria-pressed",j===i?"true":"false"));
+}
+T.forEach((x,i)=>{const b=document.createElement("button");b.type="button";b.textContent=x.en;b.onclick=()=>show(i);pk.appendChild(b)});
+show(0);
+</script>
+</body>
+</html>
